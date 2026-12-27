@@ -6,7 +6,7 @@
     - {label: "TOSEM '26", key: "TOSEM26"}
 
 - title: Languages, Algorithms, and Tools for Specifications
-  text: New language constructs, validation techniques, and evolution-aware heuristics, implemented and empirically evaluated.
+  text: A language construct for complex behavior, a technique for validating specifications, and heuristics that speed up checking as they evolve.
   papers:
     - {label: "ICSE '23", key: "Triggers"}
     - {label: "MODELS '22", key: "DBLP:conf/models/MaayanMR22"}
