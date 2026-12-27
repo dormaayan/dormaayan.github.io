@@ -4,6 +4,7 @@ title: About
 permalink: /
 subtitle: Ph.D. Candidate in Computer Science, <a href='https://english.tau.ac.il/'>Tel Aviv University</a>
 
+statement: I study how software engineers work with formal methods, and turn those insights into new languages, algorithms, and tools that help make rigorous development practical.
 cv_pdf: DorMaayan-CV.pdf
 address: 253 Check Point Building, School of Computer Science, Tel Aviv University, Tel Aviv 6997801, Israel
 
@@ -12,8 +13,6 @@ research_themes: true # blocks from _data/themes.yml
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons under the name
 ---
-
-I study how software engineers work with formal methods, and turn those insights into new languages, algorithms, and tools that help make rigorous development practical.
 
 I am completing my Ph.D. in the <a href='https://www.cs.tau.ac.il/~maozs/group.html'>Software Modeling Lab</a> at Tel Aviv University, advised by <a href='https://www.cs.tau.ac.il/~maozs/'>Prof. Shahar Maoz</a>. My work, part of the <a href='https://smlab.cs.tau.ac.il/syntech/'>SYNTECH</a> project, focuses on reactive synthesis: generating correct-by-construction software from its specification.
 
