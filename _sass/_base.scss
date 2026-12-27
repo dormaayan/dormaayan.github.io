@@ -724,3 +724,78 @@ progress {
      display: block;
      height: inherit;
  }
+
+// Homepage contact row and address, publication awards, badge contrast
+
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1.1rem;
+  margin: 0.75rem 0 1.75rem;
+  font-size: 1.6rem;
+  a i::before {
+    color: var(--global-text-color);
+  }
+  a:hover i::before {
+    color: var(--global-theme-color);
+  }
+  .cv-link {
+    font-size: 0.95rem;
+    font-weight: 400;
+    padding: 0.2rem 0.8rem;
+    border: 1px solid var(--global-theme-color);
+    border-radius: 3px;
+    color: var(--global-theme-color);
+    &:hover {
+      background-color: var(--global-theme-color);
+      color: var(--global-bg-color);
+      text-decoration: none;
+    }
+  }
+}
+
+.office-address {
+  margin: 2.5rem 0 1.5rem;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+}
+
+.publications .award {
+  color: var(--global-honor-color);
+  font-weight: 500;
+}
+
+.publications ol.bibliography li .abbr abbr,
+.cv .badge.danger-color-dark {
+  color: var(--global-badge-text-color) !important;
+}
+
+// Homepage research themes
+
+.themes {
+  margin: 1rem 0 2rem;
+  .theme {
+    border-left: 3px solid var(--global-theme-color);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 0.35rem;
+    }
+    p {
+      margin-bottom: 0.35rem;
+    }
+  }
+  .theme-papers a {
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-right: 1rem;
+  }
+}
+
+// Keep linked papers clear of the fixed navbar
+.publications ol.bibliography li .row > div[id] {
+  scroll-margin-top: 80px;
+}

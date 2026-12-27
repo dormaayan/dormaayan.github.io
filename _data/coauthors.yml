@@ -1,5 +1,45 @@
-Shahar:
--   firstname: ["Shahar", "S.", "S. M.", "Shahar Maoz", "Maoz"]
-    lastname: ["Shahar", "S.", "S. M.", "Shahar Maoz", "Maoz"]
+# Last name -> first name and homepage; links names in the publication lists
+"Maoz":
+  - firstname: ["Shahar"]
     url: https://www.cs.tau.ac.il/~maozs/
+
+"Ringert":
+  - firstname: ["Jan Oliver"]
+    url: https://ringert.blogspot.com/p/about.html
+
+"Sunshine":
+  - firstname: ["Joshua"]
+    url: https://www.cs.cmu.edu/~jssunshi/
+
+"Aldrich":
+  - firstname: ["Jonathan"]
+    url: https://www.cs.cmu.edu/~aldrich/
+
+"Crane":
+  - firstname: ["Keenan"]
+    url: https://www.cs.cmu.edu/~kmcrane/
+
+"Kulkarni":
+  - firstname: ["Chinmay"]
+    url: https://www.cs.cmu.edu/~chinmayk/
+
+"Gil":
+  - firstname: ["Yossi"]
+    url: https://yogi.cswp.cs.technion.ac.il/
+
+"Ni":
+  - firstname: ["Wode"]
+    url: https://wodenimoni.com/
+
+"Ye":
+  - firstname: ["Katherine"]
+    url: https://katherineye.com/
+
+"Wise":
+  - firstname: ["Jenna"]
+    url: https://jennalwise.github.io/
+
+"Krieger":
+  - firstname: ["Max"]
+    url: https://maxkrieger.com/
 

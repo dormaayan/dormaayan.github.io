@@ -2,31 +2,21 @@
 layout: about
 title: About
 permalink: /
-subtitle: Computer Science Ph.D. Student, <a href='https://english.tau.ac.il/'>Tel Aviv University</a>.
+subtitle: Ph.D. Candidate in Computer Science, <a href='https://english.tau.ac.il/'>Tel Aviv University</a>
 
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  address: >
-    <p>253 Check Point Building</p>
-    <p>School of Computer Science</p>
-    <p>Tel Aviv University</p>
-    <p>Tel Aviv 6997801, Israel</p>
+cv_pdf: DorMaayan-CV.pdf
+address: 253 Check Point Building, School of Computer Science, Tel Aviv University, Tel Aviv 6997801, Israel
 
 news: false  # includes a list of news items
+research_themes: true # blocks from _data/themes.yml
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true  # includes social icons at the bottom of the page
+social: true  # includes social icons under the name
 ---
 
-I'm a Ph.D. student at the School of Computer Science, <a href='https://english.tau.ac.il/'>Tel Aviv University</a>, in the <a href='https://www.cs.tau.ac.il/~maozs/group.htmlc'>Software Modeling Lab</a> under the supervision of <a href='https://www.cs.tau.ac.il/~maozs/index.html'>Prof. Shahar Maoz</a>. 
+I study how software engineers use formal methods, and build techniques that make them practical. I work in the <a href='https://www.cs.tau.ac.il/~maozs/group.html'>Software Modeling Lab</a> at Tel Aviv University, advised by <a href='https://www.cs.tau.ac.il/~maozs/'>Prof. Shahar Maoz</a>.
 
-My research interests are in the intersection of Software Engineering, Programming Languages, and HCI. Currently, I am working on making reactive synthesis more usable as part of the <a href='https://smlab.cs.tau.ac.il/syntech/'>SYNTECH</a> project.
+My Ph.D. work, part of the <a href='https://smlab.cs.tau.ac.il/syntech/'>SYNTECH</a> project, is on reactive synthesis: generating correct-by-construction software from its specification. It combines empirical studies of engineers with new language constructs, analyses, and heuristics, published at ICSE, ASE, and TOSEM.
 
-Before joining TAU, I completed my MSc. at Technion under the supervision of Prof. Yosi Gil and was a visiting researcher at the <a href='https://penrose.cs.cmu.edu/'>Penrose</a> research group at Carnegie Mellon University, hosted by <a href='https://www.cs.cmu.edu/~jssunshi/'>Prof. Joshua Sunshine</a>.
+Earlier, I was a visiting researcher in the <a href='https://penrose.cs.cmu.edu/'>Penrose</a> group at Carnegie Mellon University, hosted by <a href='https://www.cs.cmu.edu/~jssunshi/'>Prof. Joshua Sunshine</a>. Our work on how people create diagrams appeared at CHI, with a Best Paper Honorable Mention, and at SIGGRAPH. I completed my M.Sc. at the Technion, advised by <a href='https://yogi.cswp.cs.technion.ac.il/'>Prof. Yossi Gil</a>.
 
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](http://fortawesome.github.io/Font-Awesome/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+Alongside my research, I have spent seven years in industry building and leading R&D for high-reliability systems, today as an R&D group manager. Both sides shape my goal: making rigorous development tools usable by domain experts.

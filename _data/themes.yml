@@ -1,0 +1,19 @@
+# Research themes on the homepage. "key" is the entry key in _bibliography/papers.bib
+- title: Reactive Synthesis in Practice
+  text: Empirical studies of how engineers specify, synthesize, and debug reactive systems, and development methods that support them.
+  papers:
+    - {label: "ICSE '23", key: "Exploratory"}
+    - {label: "TOSEM '26", key: "TOSEM26"}
+
+- title: Specification Languages and Analysis
+  text: Language constructs, systematic validation, and evolution-aware algorithms that make formal specifications easier to write, trust, and check.
+  papers:
+    - {label: "ICSE '23", key: "Triggers"}
+    - {label: "MODELS '22", key: "DBLP:conf/models/MaayanMR22"}
+    - {label: "ASE '25", key: "ASE25"}
+
+- title: Human-Centered Diagramming Tools
+  text: How domain experts turn ideas into diagrams, and Penrose, a system that generates diagrams from mathematical notation.
+  papers:
+    - {label: "CHI '20", key: "DBLP:conf/chi/MaayanNYKS20"}
+    - {label: "SIGGRAPH '20", key: "DBLP:journals/tog/YeNKMWASC20"}
