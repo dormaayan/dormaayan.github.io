@@ -100,3 +100,13 @@ html:not([data-theme='dark']) { --global-bg-color: #FCFBF8; --global-card-bg-col
   }
   .row > .text-center { text-align: left !important; }
 }
+
+// Let papers use the full width; the full list keeps room for the year on the right
+@media (min-width: 768px) {
+  .publications ol.bibliography li .row {
+    flex-wrap: nowrap;
+    > .abbr { flex: 0 0 118px; max-width: 118px; }
+    > div[id] { flex: 1 1 0; min-width: 0; max-width: none; }
+  }
+  .publications h2.year ~ ol.bibliography li .row > div[id] { margin-right: 80px; }
+}
