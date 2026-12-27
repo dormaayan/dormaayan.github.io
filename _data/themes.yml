@@ -6,7 +6,7 @@
     - {label: "ICSE '23", key: "Exploratory"}
     - {label: "TOSEM '26", key: "TOSEM26"}
 
-- title: Languages, Algorithms, and Tools for Specifications
+- title: Tools for Formal Specifications
   icon: spec
   text: Making formal specifications easier to write, easier to validate, and faster to check as they evolve.
   papers:
@@ -15,7 +15,7 @@
     - {label: "MODELS '22", key: "DBLP:conf/models/MaayanMR22"}
     - {label: "ASE '25", key: "ASE25"}
 
-- title: Human-Centered Diagramming Tools
+- title: Human-Centered Diagramming
   icon: diagram
   text: How domain experts turn ideas into diagrams, and Penrose, a system that generates diagrams from mathematical notation.
   papers:
