@@ -76,6 +76,7 @@ layout: default
           {% if page.selected_papers -%}
             <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">Selected Publications</a></h2>
             {%- include selected_papers.html %}
+            <p class="all-publications"><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
           {%- endif %}
 
           {%- if page.address %}
