@@ -35,7 +35,8 @@ html:not([data-theme='dark']) { --global-bg-color: #FCFBF8; --global-card-bg-col
   .theme { border-left: 0; border-top: 1px solid var(--global-divider-color); padding: 1rem 0 0; margin: 0; display: flex; flex-direction: column; }
   .theme h3 { font-size: 1.12rem; line-height: 1.3; }
   .theme p { font-size: 0.95rem; }
-  .theme .theme-papers { margin-top: auto; padding-top: 0.4rem; }
+  .theme .theme-papers { margin-top: auto; padding-top: 0.4rem; display: flex; flex-wrap: wrap; gap: 0 0.7rem; }
+  .theme .theme-papers a { margin: 0; font-size: 0.84rem; white-space: nowrap; }
 }
 .theme-icon {
   width: 58px;

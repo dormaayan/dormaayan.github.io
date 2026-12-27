@@ -11,6 +11,7 @@
   text: Making formal specifications easier to write, easier to validate, and faster to check as they evolve.
   papers:
     - {label: "ICSE '23", key: "Triggers"}
+    - {label: "ICSE NIER '23", key: "Patterns"}
     - {label: "MODELS '22", key: "DBLP:conf/models/MaayanMR22"}
     - {label: "ASE '25", key: "ASE25"}
 
